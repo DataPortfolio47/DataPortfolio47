@@ -16,9 +16,7 @@
 
 ## 🛠️ Herramientas
 
-<p>
-    <img src="https://img.shields.io/badge/SQL-Intermedio-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Skill Badge">
-     <p>
+<p><img src="https://img.shields.io/badge/SQL-Intermedio-4479A1?style=flat&logo=mysql&logoColor=white" alt="SQL Skill Badge"><p>
 
 <p><img src="https://img.shields.io/badge/Power%20BI-Intermedio-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI Skill Badge"><p>
 
